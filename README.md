@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Anshita 👋
 
-<!--
-**Anshita0310/Anshita0310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend & AI Engineer
 
-Here are some ideas to get you started:
+Currently building:
+- AI Agents
+- LangGraph Workflows
+- Voice Bot Systems
+- FastAPI Backends
+- Spring Boot Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### Bot Builder Platform
+AI-powered drag-and-drop platform for creating conversational workflows using LangGraph.
+
+### VoiceBot
+Voice-enabled conversational AI with intent routing and workflow execution.
+
+### Thalassemia-AI
+AI-powered donor matching and screening system.
+
+## Tech Stack
+
+Python • FastAPI • LangGraph • LangChain • Spring Boot • MongoDB • Qdrant • React • TypeScript
